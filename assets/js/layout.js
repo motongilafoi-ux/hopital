@@ -17,8 +17,8 @@ document.addEventListener("DOMContentLoaded", () => {
       .catch(err => console.error(err));
   };
 
-  loadPartial("#navbar", "/partials/navbar.html");
-  loadPartial("#footer", "/partials/footer.html");
+  loadPartial("#navbar", "partials/navbar.html");
+  loadPartial("#footer", "partials/footer.html");
 
 });
 
