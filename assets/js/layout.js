@@ -1,28 +1,38 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-  const basePath = window.location.pathname.startsWith("/hopital/")
-    ? "/hopital/"
-    : "/";
+    // Déterminer la racine du site
+    const basePath = window.location.pathname.startsWith("/hopital/")
+        ? "/hopital/"
+        : "/";
 
-  const loadPartial = (selector, url) => {
-    const element = document.querySelector(selector);
-    if (!element) return;
+    // Charger les composants HTML
+    const loadPartial = (selector, url) => {
+        const element = document.querySelector(selector);
+        if (!element) return;
 
-    fetch(basePath + url)
-      .then(res => {
-        if (!res.ok) {
-          throw new Error(`Erreur ${res.status} : ${url}`);
-        }
-        return res.text();
-      })
-      .then(html => {
-        element.innerHTML = html;
-      })
-      .catch(err => console.error(err));
-  };
+        fetch(basePath + url)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`Erreur ${response.status} : ${url}`);
+                }
+                return response.text();
+            })
+            .then(html => {
+                element.innerHTML = html;
 
-  loadPartial("#navbar", "partials/navbar.html");
-  loadPartial("#footer", "partials/footer.html");
+                // Adapter les liens de navigation
+                if (selector === "#navbar") {
+                    element.querySelectorAll("[data-site-path]")
+                        .forEach(link => {
+                            link.href = basePath + link.dataset.sitePath;
+                        });
+                }
+            })
+            .catch(error => console.error(error));
+    };
+
+    loadPartial("#navbar", "partials/navbar.html");
+    loadPartial("#footer", "partials/footer.html");
 
 });
