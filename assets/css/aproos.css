@@ -1,0 +1,623 @@
+/*  STYLE GÉNÉRAL */
+.apropos-banner,
+.apropos-presentation,
+.apropos-mission,
+.apropos-valeurs,
+.apropos-engagement,
+.apropos-equipe,
+.apropos-cta {
+    font-family: Arial, sans-serif;
+}
+
+.apropos-subtitle {
+    display: inline-block;
+    color: #133194;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: auto;
+}
+
+.section-heading h2 {
+    color: #15165a;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #322083;
+    line-height: 1.8;
+}
+
+
+/* BANNIÈRE */
+
+.apropos-banner {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image: url("/assets/images/services/banniere-services.png");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.apropos-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 20, 107, 0.92),
+        rgba(7, 8, 107, 0.45)
+    );
+}
+
+.apropos-banner-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.apropos-label {
+    color: #3a38ac;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.apropos-banner h1 {
+    font-size: clamp(38px, 5vw, 56px);
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.apropos-banner p {
+    max-width: 620px;
+    color: #edf5f8;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.apropos-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background: #0f1197;
+    color: white;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.apropos-btn:hover {
+    background: #0d2575;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* PRÉSENTATION */
+
+.apropos-presentation {
+    background: white;
+}
+
+.presentation-image {
+    position: relative;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.presentation-image > img {
+    display: block;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.presentation-badge {
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 20px;
+    background: #0f4391;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(51, 20, 124, 0.15);
+}
+
+.presentation-badge > span {
+    font-size: 30px;
+}
+
+.presentation-badge strong,
+.presentation-badge small {
+    display: block;
+}
+
+.presentation-badge strong {
+    font-size: 15px;
+}
+
+.presentation-badge small {
+    margin-top: 4px;
+    color: #e0fffa;
+}
+
+.apropos-presentation h2 {
+    color: #22185f;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.apropos-presentation h2 span {
+    color: #103583;
+}
+
+.apropos-presentation p {
+    color: #312b7e;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.apropos-primary-btn {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #0f0d94;
+    color: white;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.apropos-primary-btn:hover {
+    background: #1129b1;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/*  MISSION ET VISION */
+
+.apropos-mission {
+    background: #f4f8fa;
+}
+
+.mission-card {
+    height: 100%;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    border-left: 5px solid #0d3c94;
+    box-shadow: 0 5px 20px rgba(27, 20, 124, 0.05);
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(33, 28, 110, 0.1);
+}
+
+.vision-card {
+    border-left-color: #3276a0;
+}
+
+.mission-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f6f3;
+    border-radius: 12px;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.vision-card .mission-icon {
+    background: #eaf2f9;
+}
+
+.mission-card h3 {
+    color: #1c246b;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #71808a;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+
+/* NOS VALEURS */
+
+/* NOS ENGAGEMENTS */
+
+.apropos-engagement {
+    background: #f4f8fa;
+}
+
+.apropos-engagement h2 {
+    color: #15165a;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.engagement-intro {
+    color: #71808a;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.engagement-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.engagement-check {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e7edff;
+    color: #153bba;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.engagement-item h5 {
+    color: #15165a;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.engagement-item p {
+    color: #71808a;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.engagement-image {
+    position: relative;
+}
+
+.engagement-image img {
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.engagement-image-caption {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    padding: 20px;
+    background: rgba(10, 20, 80, 0.88);
+    color: white;
+    border-radius: 10px;
+}
+
+.engagement-image-caption h4 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.engagement-image-caption p {
+    color: #e5eaff;
+    margin-bottom: 0;
+}
+
+
+/* NOS ENGAGEMENTS /*
+.apropos-engagement {
+    background: #f4f8fa;
+}
+
+.apropos-engagement h2 {
+    color: #153b50;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.engagement-intro {
+    color: #71808a;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.engagement-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.engagement-check {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dff5ef;
+    color: #0d9488;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.engagement-item h5 {
+    color: #153b50;
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.engagement-item p {
+    color: #71808a;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.engagement-image {
+    position: relative;
+}
+
+.engagement-image img {
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.engagement-image-caption {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    padding: 20px;
+    background: rgba(5, 45, 60, 0.88);
+    color: white;
+    border-radius: 10px;
+}
+
+.engagement-image-caption h4 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.engagement-image-caption p {
+    color: #e5f4f5;
+    margin-bottom: 0;
+}
+
+
+/* ÉQUIPE MÉDICALE */
+
+.apropos-equipe {
+    background: white;
+}
+
+.equipe-card {
+    height: 100%;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e8eff2;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(20, 50, 65, 0.05);
+    transition: 0.3s;
+}
+
+.equipe-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(20, 50, 65, 0.12);
+}
+
+.equipe-card img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.equipe-card-content {
+    padding: 23px;
+}
+
+.equipe-card-content h4 {
+    color: #152350;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.equipe-card-content p {
+    color: #71808a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/*  APPEL À L'ACTION */
+
+.apropos-cta {
+    background: linear-gradient(
+        120deg,
+        #0a2270,
+        #101e97
+    );
+    color: white;
+}
+
+.apropos-cta > .container > span {
+    color: #b4fff2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.apropos-cta h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.apropos-cta p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e3fffb;
+    line-height: 1.8;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cta-btn-light,
+.cta-btn-outline {
+    padding: 13px 25px;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.cta-btn-light {
+    background: white;
+    color: #081a7f;
+}
+
+.cta-btn-light:hover {
+    background: #e5f6f3;
+    color: #08287f;
+    transform: translateY(-3px);
+}
+
+.cta-btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.cta-btn-outline:hover {
+    background: white;
+    color: #0a2888;
+    transform: translateY(-3px);
+}
+
+
+/*  RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .presentation-image > img {
+        height: 350px;
+    }
+
+    .engagement-image img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .apropos-banner {
+        min-height: 380px;
+        background-position: center;
+    }
+
+    .apropos-banner h1 {
+        font-size: 36px;
+    }
+
+    .apropos-banner p {
+        font-size: 15px;
+    }
+
+    .apropos-presentation h2,
+    .apropos-engagement h2 {
+        font-size: 28px;
+    }
+
+    .presentation-image > img {
+        height: 300px;
+    }
+
+    .engagement-image img {
+        height: 300px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .apropos-cta h2 {
+        font-size: 28px;
+    }
+
+    .mission-card {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .apropos-banner h1 {
+        font-size: 31px;
+    }
+
+    .presentation-badge {
+        left: 0;
+        padding: 12px;
+    }
+
+    .presentation-badge strong {
+        font-size: 13px;
+    }
+
+    .presentation-badge small {
+        font-size: 11px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/photo/favicon.png">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/contact.css">
+
+    <title>Rendez-vous</title>
+
+</head>
+
+<body>
+
+    <!--NAVBAR -->
+    <div id="navbar"></div>
+
+     <main>
+    <!-- Bannière -->
+    <section class="contact-hero">
+      <div class="container contact-hero-content">
+        <span class="hero-eyebrow">HÔPITAL SAINTE FAMILLE</span>
+        <h1>Contactez-nous</h1>
+        <p>Une question, un besoin d'information ou une demande d'assistance ?
+          Notre équipe est à votre écoute.</p>
+        <a href="#formulaire-contact" class="btn btn-light btn-lg mt-3">Nous écrire</a>
+      </div>
+    </section>
+
+    <!-- Coordonnées -->
+    <section class="section-space">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-kicker">RESTONS EN CONTACT</span>
+          <h2>Nos coordonnées</h2>
+          <p>Retrouvez ici les principaux moyens de joindre notre établissement.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-sm-6 col-lg-3">
+            <article class="contact-info-card h-100">
+              <div class="info-icon"><i class="bi bi-geo-alt"></i>⌖</div>
+              <h3>Notre adresse</h3>
+              <p>N°35, AV/ ma_soeur, Q/mbanzalemba, C/lemba, Kinshasa, République démocratique du Congo</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="contact-info-card h-100">
+              <div class="info-icon">☎</div>
+              <h3>Téléphone</h3>
+              <p>+243 811189634</p>
+              <a href="tel:+243811189634">Appeler l'hôpital</a>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="contact-info-card h-100">
+              <div class="info-icon">✉</div>
+              <h3>Adresse e-mail</h3>
+              <p>contact@hopital.com</p>
+              <a href="mailto:contact@hopital.com">Envoyer un e-mail</a>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="contact-info-card h-100">
+              <div class="info-icon">◷</div>
+              <h3>Disponibilité</h3>
+              <p>Accueil : lundi au samedi<br>Urgences : 24h/24</p>
+            </article>
+          </div>
+        </div>
+        <p class="sample-note">Kinshasa N°35 AV/ma_soeur Q/mbanzalemba C/lemba.</p>
+      </div>
+    </section>
+
+    <!-- Formulaire et informations pratiques -->
+    <section class="contact-main-section section-space" id="formulaire-contact">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <span class="section-kicker">ÉCRIVEZ-NOUS</span>
+              <h2>Envoyez-nous un message</h2>
+              <p class="form-intro">Remplissez le formulaire ci-dessous. Les champs marqués d'un astérisque sont obligatoires.</p>
+
+              <div id="form-alert" class="alert d-none" role="status" aria-live="polite"></div>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nom" class="form-label">Nom complet *</label>
+                    <input type="text" class="form-control" id="nom" name="nom" placeholder="Votre nom complet" required>
+                    <div class="invalid-feedback">Veuillez saisir votre nom.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Adresse e-mail *</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="exemple@email.com" required>
+                    <div class="invalid-feedback">Veuillez saisir une adresse e-mail valide.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telephone" class="form-label">Téléphone</label>
+                    <input type="tel" class="form-control" id="telephone" name="telephone" placeholder="+243 ...">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="sujet" class="form-label">Sujet *</label>
+                    <select class="form-select" id="sujet" name="sujet" required>
+                      <option value="">Choisissez un sujet</option>
+                      <option value="Demande d'information">Demande d'information</option>
+                      <option value="Rendez-vous">Rendez-vous</option>
+                      <option value="Services médicaux">Services médicaux</option>
+                      <option value="Réclamation">Réclamation</option>
+                      <option value="Suggestion">Suggestion</option>
+                      <option value="Autre">Autre</option>
+                    </select>
+                    <div class="invalid-feedback">Veuillez choisir un sujet.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Votre message *</label>
+                    <textarea class="form-control" id="message" name="message" rows="6"
+                      placeholder="Écrivez votre message ici..." required minlength="10"></textarea>
+                    <div class="invalid-feedback">Votre message doit contenir au moins 10 caractères.</div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-contact-submit">
+                      Envoyer le message <span aria-hidden="true">→</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+              <p class="privacy-note">Évitez d'inscrire des informations médicales confidentielles dans ce formulaire.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <aside class="contact-side-card">
+              <span class="section-kicker">À VOTRE SERVICE</span>
+              <h2>Comment pouvons-nous vous aider ?</h2>
+              <p>Notre personnel vous oriente vers le service adapté à votre demande.</p>
+
+              <div class="service-line">
+                <span class="service-symbol">+</span>
+                <div><h3>Urgences</h3><p>Pour une urgence médicale, rendez-vous directement au service des urgences ou appelez les secours locaux.</p></div>
+              </div>
+              <div class="service-line">
+                <span class="service-symbol">i</span>
+                <div><h3>Renseignements</h3><p>Pour obtenir des informations sur les services, les horaires et les démarches administratives.</p></div>
+              </div>
+              <div class="service-line">
+                <span class="service-symbol">♡</span>
+                <div><h3>Assistance aux patients</h3><p>Pour toute question concernant l'accueil et l'accompagnement des patients.</p></div>
+              </div>
+
+              <a class="whatsapp-link" href="https://wa.me/243 811189634" target="_blank" rel="noopener">
+                Contacter par WhatsApp ↗
+              </a>
+              <small class="sample-note d-block mt-2">Remplace le numéro fictif du lien WhatsApp avant la mise en ligne.</small>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localisation -->
+    <section class="section-space">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-kicker">NOUS TROUVER</span>
+          <h2>Localisation de l'hôpital</h2>
+          <p>Consultez la carte pour préparer votre déplacement.</p>
+        </div>
+        <div class="map-placeholder">
+          <div>
+            <div class="map-pin">⌖</div>
+            <h3>Hôpital Sainte Famille</h3>
+            <p>Ajoutez ici l'adresse exacte de votre établissement.</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Hopital+Sainte+Famille+Kinshasa"
+               target="_blank" rel="noopener" class="btn btn-outline-primary">Voir sur Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+ <!--  FOOTER -->
+    <div id="footer"></div>
+    <!-- Bootstrap JavaScript -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript du site -->
+    <script src="./assets/js/layout.js"></script>
+    <script src="/assets/js/contact.js"></script>
+</body>
+
+</html>

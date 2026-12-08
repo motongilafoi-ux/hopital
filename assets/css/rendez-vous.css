@@ -1,0 +1,234 @@
+/* PAGE RENDEZ-VOUS */
+
+.rendez-vous-page {
+    background: #f5f8fc;
+    padding-bottom: 50px;
+}
+
+/* Bannière */
+
+.rdv-banner {
+    background: linear-gradient(120deg, #0756a5, #159bd0);
+    color: white;
+    padding: 65px 20px;
+}
+
+.rdv-banner h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.rdv-banner p {
+    font-size: 17px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Conteneur du formulaire */
+
+.formulaire-section {
+    background: white;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.formulaire-intro {
+    margin-bottom: 35px;
+}
+
+.formulaire-intro h2 {
+    color: #0756a5;
+    font-weight: bold;
+}
+
+.formulaire-intro p {
+    color: #666;
+}
+
+/* Titres */
+
+.formulaire-titre {
+    color: #0756a5;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+/* Champs */
+
+#formRendezVous label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+#formRendezVous .form-control,
+#formRendezVous .form-select {
+    min-height: 46px;
+    border: 1px solid #d5dce5;
+    border-radius: 7px;
+}
+
+#formRendezVous textarea.form-control {
+    min-height: 120px;
+}
+
+#formRendezVous .form-control:focus,
+#formRendezVous .form-select:focus {
+    border-color: #159bd0;
+    box-shadow: 0 0 0 3px rgba(21, 155, 208, 0.12);
+}
+
+/* Bouton */
+
+.btn-rdv {
+    background: #0876bd;
+    color: white;
+    padding: 13px 35px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-rdv:hover {
+    background: #0756a5;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Message */
+
+#messageRdv {
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .rdv-banner {
+        padding: 45px 15px;
+    }
+
+    .rdv-banner h1 {
+        font-size: 29px;
+    }
+
+    .formulaire-section {
+        padding: 25px 18px;
+        margin: 25px auto;
+    }
+
+}
+
+/* SECTION GALERIE */
+
+.galerie-hopital {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f5f8fa;
+}
+
+.galerie-hopital h2 {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.galerie-hopital p {
+    color: #555;
+}
+
+/* Fenêtre qui contient les images */
+
+.galerie-fenetre {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Piste animée */
+
+.galerie-piste {
+    display: flex;
+    width: max-content;
+
+    animation: defilement-droite 30s linear 2.5s infinite;
+    animation-fill-mode: backwards;
+}
+
+/* Groupe de six images */
+
+.galerie-groupe {
+    display: flex;
+    flex-shrink: 0;
+    gap: 20px;
+    padding-right: 20px;
+}
+
+/* Apparence des images */
+
+.galerie-groupe img {
+    width: 250px;
+    height: 165px;
+
+    object-fit: cover;
+    flex-shrink: 0;
+
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+/* Petit effet au passage de la souris */
+
+.galerie-groupe img:hover {
+    transform: scale(1.05);
+}
+
+/* Défilement de gauche à droite */
+
+@keyframes defilement-droite {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Arrêter le défilement lorsque la souris passe dessus */
+
+.galerie-fenetre:hover .galerie-piste {
+    animation-play-state: paused;
+}
+
+/* Adaptation aux téléphones */
+
+@media (max-width: 768px) {
+
+    .galerie-groupe img {
+        width: 190px;
+        height: 130px;
+    }
+
+}
+
+/* Respecter les préférences de réduction des animations */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .galerie-piste {
+        animation: none;
+    }
+
+    .galerie-groupe[aria-hidden="true"] {
+        display: none;
+    }
+
+}

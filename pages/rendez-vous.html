@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+     <link rel="icon" type="image.png" href="/assets/photo/favicon.png">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/rendez-vous.css">
+  <title>Rendez-vous</title>
+</head>
+
+<body>
+<!-- NAVBAR -->
+    <div id="navbar"></div>
+<!-- contenues de page -->
+
+<main class="rendez-vous-page">
+
+    <!-- En-tête -->
+    <section class="rdv-banner">
+        <div class="container text-center">
+            <h1>Demande de rendez-vous</h1>
+            <p>
+                Prenez rendez-vous avec nos professionnels de santé.
+                Nous sommes à votre écoute pour vous accompagner.
+            </p>
+        </div>
+    </section>
+
+    <!-- Formulaire -->
+    <section class="container formulaire-section">
+
+        <div class="formulaire-intro text-center">
+            <h2>Remplissez le formulaire</h2>
+            <p>Veuillez fournir des informations exactes pour faciliter votre prise en charge.</p>
+        </div>
+
+        <form id="formRendezVous">
+
+            <!-- Informations personnelles -->
+            <h4 class="formulaire-titre">1. Informations personnelles</h4>
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <label for="nom">Nom *</label>
+                    <input type="text" id="nom" name="nom"
+                           class="form-control" placeholder="Votre nom" required>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label for="postnom">Post-nom *</label>
+                    <input type="text" id="postnom" name="postnom"
+                           class="form-control" placeholder="Votre post-nom" required>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <label for="prenom">Prénom *</label>
+                    <input type="text" id="prenom" name="prenom"
+                           class="form-control" placeholder="Votre prénom" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="telephone">Numéro de téléphone *</label>
+                    <input type="tel" id="telephone" name="telephone"
+                           class="form-control" placeholder="+243..."
+                           required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email"
+                           class="form-control" placeholder="exemple@gmail.com">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="sexe">Sexe *</label>
+                    <select id="sexe" name="sexe" class="form-select" required>
+                        <option value="">Sélectionnez votre sexe</option>
+                        <option value="Masculin">Masculin</option>
+                        <option value="Féminin">Féminin</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="naissance">Date de naissance</label>
+                    <input type="date" id="naissance" name="naissance"
+                           class="form-control">
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- Informations médicales -->
+            <h4 class="formulaire-titre">2. Informations sur la consultation</h4>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label for="specialite">Spécialité médicale *</label>
+                    <select id="specialite" name="specialite"
+                            class="form-select" required>
+
+                        <option value="">Choisir une spécialité</option>
+                        <option value="Médecine générale">Médecine générale</option>
+                        <option value="Cardiologie">Cardiologie</option>
+                        <option value="Pédiatrie">Pédiatrie</option>
+                        <option value="Neurologie">Neurologie</option>
+                        <option value="Dermatologie">Dermatologie</option>
+                        <option value="Gynécologie">Gynécologie</option>
+                        <option value="Ophtalmologie">Ophtalmologie</option>
+                        <option value="Dentisterie">Dentisterie</option>
+                        <option value="ORL">ORL</option>
+                        <option value="Orthopédie">Orthopédie</option>
+
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="medecin">Médecin souhaité</label>
+                    <select id="medecin" name="medecin" class="form-select">
+                        <option value="">Choisir un médecin</option>
+                        <option value="Dr Alain Mbala">Dr Alain Mbala</option>
+                        <option value="Dr Mireille Kabeya">Dr Mireille Kabeya</option>
+                        <option value="Dr Patrick Ilunga">Dr Patrick Ilunga</option>
+                        <option value="Sarah Mbuyi">Sarah Mbuyi</option>
+                        <option value="Joseph Kanku">Joseph Kanku</option>
+                        <option value="Esther Banza">Esther Banza</option>
+                        <option value="Daniel Lukusa">Daniel Lukusa</option>
+                        <option value="Aucun médecin particulier">Aucun médecin particulier</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="date">Date souhaitée *</label>
+                    <input type="date" id="date" name="date"
+                           class="form-control" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="heure">Heure souhaitée *</label>
+                    <select id="heure" name="heure" class="form-select" required>
+                        <option value="">Choisir une heure</option>
+                        <option value="08:00">08h00</option>
+                        <option value="09:00">09h00</option>
+                        <option value="10:00">10h00</option>
+                        <option value="11:00">11h00</option>
+                        <option value="12:00">12h00</option>
+                        <option value="13:00">13h00</option>
+                        <option value="14:00">14h00</option>
+                        <option value="15:00">15h00</option>
+                        <option value="16:00">16h00</option>
+                    </select>
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label for="motif">Motif de consultation *</label>
+                    <textarea id="motif" name="motif" class="form-control"
+                              rows="4"
+                              placeholder="Expliquez brièvement la raison de votre consultation..."
+                              required></textarea>
+                </div>
+
+            </div>
+
+            <div class="form-check mb-4">
+                <input type="checkbox" id="confirmation"
+                       class="form-check-input" required>
+                <label for="confirmation" class="form-check-label">
+                    Je confirme que les informations fournies sont exactes.
+                </label>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-rdv">
+                    Envoyer ma demande
+                </button>
+            </div>
+
+            <div id="messageRdv" class="mt-3" role="status"></div>
+
+        </form>
+
+    </section>
+
+<!-- Galerie d'images de l'hôpital -->
+<section class="galerie-hopital py-5">
+
+    <div class="container-fluid">
+
+        <div class="text-center mb-4">
+            <h2>Découvrez notre hôpital</h2>
+            <p>Un environnement dédié à votre santé et à votre bien-être.</p>
+        </div>
+
+        <div class="galerie-fenetre">
+
+            <div class="galerie-piste">
+
+                <!-- Les 6 images originales -->
+                <div class="galerie-groupe">
+
+                    <img src="/assets/images/galerie/image-1.png"
+                         alt="Accueil de l'hôpital">
+
+                    <img src="/assets/images/galerie/image-2.png"
+                         alt="Personnel médical">
+
+                    <img src="/assets/images/galerie/image-3.png"
+                         alt="Consultation médicale">
+
+                    <img src="/assets/images/galerie/image-4.png"
+                         alt="Soins aux patients">
+
+                    <img src="/assets/images/galerie/image-5.png"
+                         alt="Service hospitalier">
+
+                    <img src="/assets/images/galerie/image-6.png"
+                         alt="Équipe médicale">
+
+                </div>
+
+                <!-- Répétition des images pour assurer un défilement continu -->
+                <div class="galerie-groupe" aria-hidden="true">
+
+                    <img src="/assets/images/galerie/image-1.png" alt="">
+                    <img src="/assets/images/galerie/image-2.png" alt="">
+                    <img src="/assets/images/galerie/image-3.png" alt="">
+                    <img src="/assets/images/galerie/image-4.png" alt="">
+                    <img src="/assets/images/galerie/image-5.png" alt="">
+                    <img src="/assets/images/galerie/image-6.png" alt="">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+ <!--  FOOTER -->
+    <div id="footer"></div>
+    <!-- Bootstrap JavaScript -->
+    <script src="/assets/js/layout.js"></script>
+    <script src="/assets/js/layout.js"></script>
+    <script src="/assets/js/rendez-vous.js"></script>
+
+</body>
+
+</html>

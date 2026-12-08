@@ -1,0 +1,213 @@
+/* INTRODUCTION */
+
+.med-intro {
+    background: linear-gradient(120deg, #075985, #0796ca);
+    color: white;
+    padding: 65px 0;
+}
+
+.med-label {
+    display: inline-block;
+    padding: 8px 18px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.med-intro h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.med-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #eaf7ff;
+}
+
+
+/*  CONTENU PRINCIPAL */
+
+.med-main {
+    background: #f5f8fc;
+    padding: 60px 0;
+}
+
+
+/*SECTIONS*/
+
+.med-section {
+    margin-bottom: 65px;
+}
+
+.med-section-title {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.med-section-title h2 {
+    color: #075985;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.med-section-title p {
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* CARTE MÉDECIN */
+
+.med-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    height: 100%;
+    min-height: 210px;
+
+    background: white;
+    padding: 25px;
+
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.med-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+
+/* PHOTO RONDE */
+
+.med-photo {
+    width: 125px;
+    height: 125px;
+
+    min-width: 125px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    border: 4px solid #e1f3fc;
+}
+
+.med-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.med-card:hover .med-photo img {
+    transform: scale(1.08);
+}
+
+
+/* INFORMATIONS DU MÉDECIN */
+
+.med-info {
+    flex: 1;
+}
+
+.med-category {
+    color: #087cc1;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.med-info h3 {
+    color: #123e59;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 7px 0;
+}
+
+.med-info h4 {
+    color: #087cc1;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.med-info p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .med-intro {
+        padding: 45px 15px;
+    }
+
+    .med-intro h1 {
+        font-size: 29px;
+    }
+
+    .med-main {
+        padding: 40px 0;
+    }
+
+    .med-card {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .med-photo {
+        width: 100px;
+        height: 100px;
+        min-width: 100px;
+    }
+
+    .med-info h3 {
+        font-size: 18px;
+    }
+
+    .med-info p {
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .med-card {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .med-photo {
+        width: 85px;
+        height: 85px;
+        min-width: 85px;
+    }
+
+    .med-info h3 {
+        font-size: 16px;
+    }
+
+    .med-info h4 {
+        font-size: 13px;
+    }
+
+}

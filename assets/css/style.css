@@ -1,0 +1,1739 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+}
+
+
+/* SECTION BIENVENUE */
+
+.welcome-section {
+    padding: 80px 0;
+    background-color: #101e75;
+}
+
+.welcome-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.welcome-label {
+    display: inline-block;
+    margin-bottom: 15px;
+
+    color: #75b9ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-content h1 {
+    margin-bottom: 20px;
+
+    color: #3a69a7;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.welcome-content p {
+    margin-bottom: 30px;
+
+    color: #2f4691;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* SECTION DES BLOGS */
+
+.blogs-section {
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #101e75;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    color: #101e75;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.section-heading p {
+    color: #6c757d;
+}
+
+
+/* CARTE BLOG */
+
+.blog-card {
+    height: 100%;
+
+    overflow: hidden;
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 18px rgba(16, 30, 117, 0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(16, 30, 117, 0.12);
+}
+
+
+/* GRAND BLOG*/
+
+.blog-large {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+
+/* Image du grand blog */
+
+.blog-image-large {
+    width: 100%;
+    height: 320px;
+
+    overflow: hidden;
+}
+
+.blog-image-large img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: none;
+    display: block;
+}
+
+
+/* PETITS BLOGS */
+
+.small-blogs {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    height: 100%;
+}
+
+
+/* Chaque petit blog */
+
+.blog-small {
+    display: flex;
+
+    height: 210px;
+    min-height: 210px;
+
+    overflow: hidden;
+}
+
+
+/* Image petit blog */
+
+.blog-small-image {
+    width: 40%;
+    height: 100%;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+.blog-small-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* CONTENU DES BLOGS */
+
+.blog-content {
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-category {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #101e75;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.blog-content h3 {
+    margin: 0 0 10px;
+
+    color: #101e75;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.blog-content p {
+    margin-bottom: 15px;
+
+    color: #6c757d;
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* LIEN DES PETITS BLOGS */
+
+.read-more {
+    margin-top: auto;
+
+    color: #101e75;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.read-more:hover {
+    color: #153bba;
+    text-decoration: underline;
+}
+
+
+/* BOUTON */
+
+.blog-content .btn {
+    align-self: flex-start;
+}
+
+/* RESPONSIVE : TABLETTES */
+
+@media (max-width: 991px) {
+
+    .welcome-content h1 {
+        font-size: 34px;
+    }
+
+    /*
+       Sur tablette, les petits blogs
+       passent en dessous du grand blog.
+    */
+
+    .blog-small {
+        height: 220px;
+    }
+
+    .blog-small-image {
+        width: 40%;
+    }
+
+}
+
+/*
+   RESPONSIVE : TELEPHONES */
+
+@media (max-width: 576px) {
+
+    .welcome-section {
+        padding: 60px 15px;
+    }
+
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .blogs-section {
+        padding: 50px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+
+    /* Petit blog en colonne */
+
+    .blog-small {
+        display: block;
+
+        height: auto;
+        min-height: 0;
+    }
+
+    .blog-small-image {
+        width: 100%;
+        height: 200px;
+    }
+
+    .blog-content {
+        padding: 20px;
+    }
+
+}
+/* CONFIGURATION GENERALE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+}
+
+
+/* SECTION BIENVENUE */
+
+.welcome-section {
+    padding: 80px 0;
+    background-color: #eef5ff;
+}
+
+.welcome-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.welcome-label {
+    display: inline-block;
+    margin-bottom: 15px;
+
+    color: #0d6efd;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-content h1 {
+    margin-bottom: 20px;
+
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.welcome-content p {
+    margin-bottom: 30px;
+
+    color: #4f5385;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/*  SECTION DES BLOGS */
+
+.blogs-section {
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #0d6efd;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.section-heading p {
+    color: #6c757d;
+}
+
+
+/*  CARTE BLOG */
+
+.blog-card {
+    height: 100%;
+
+    overflow: hidden;
+
+    background-color: #ffffff;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* GRAND BLOG */
+
+.blog-large {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+
+/* Image du grand blog */
+
+.blog-image-large {
+    width: 100%;
+    height: 320px;
+
+    overflow: hidden;
+}
+
+.blog-image-large img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* PETITS BLOGS */
+
+.small-blogs {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+
+    height: 100%;
+}
+
+
+/* Chaque petit blog */
+
+.blog-small {
+    display: flex;
+
+    height: 210px;
+    min-height: 210px;
+
+    overflow: hidden;
+}
+
+
+/* Image petit blog */
+
+.blog-small-image {
+    width: 40%;
+    height: 100%;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+.blog-small-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/*  CONTENU DES BLOGS */
+
+.blog-content {
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-category {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #0d6efd;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.blog-content h3 {
+    margin: 0 0 10px;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.blog-content p {
+    margin-bottom: 15px;
+
+    color: #6c757d;
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* LIEN DES PETITS BLOGS */
+
+.read-more {
+    margin-top: auto;
+
+    color: #0d6efd;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+
+/* BOUTON */
+
+.blog-content .btn {
+    align-self: flex-start;
+}
+
+
+/* RESPONSIVE : TABLETTES */
+
+@media (max-width: 991px) {
+
+    .welcome-content h1 {
+        font-size: 34px;
+    }
+
+    /*
+       Sur tablette, les petits blogs
+       passent en dessous du grand blog.
+    */
+
+    .blog-small {
+        height: 220px;
+    }
+
+    .blog-small-image {
+        width: 40%;
+    }
+
+}
+
+
+/* 
+   RESPONSIVE : TELEPHONES */
+
+@media (max-width: 576px) {
+
+    .welcome-section {
+        padding: 60px 15px;
+    }
+
+    .welcome-content h1 {
+        font-size: 28px;
+    }
+
+    .blogs-section {
+        padding: 50px 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+
+    /* Petit blog en colonne */
+
+    .blog-small {
+        display: block;
+
+        height: auto;
+        min-height: 0;
+    }
+
+    .blog-small-image {
+        width: 100%;
+        height: 200px;
+    }
+
+    .blog-content {
+        padding: 20px;
+    }
+
+}
+
+
+/* FOOTER PRINCIPAL */
+.footer {
+    background-color: hsla(209, 98%, 52%, 0.274);
+    color: white;
+    width: 100%;
+    margin: 0;
+    padding: 40px 0 20px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #83919e, #0dcaf0);
+}
+/* Conteneur des 3 blocs */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Chaque bloc */
+.footer-blog {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Titres */
+.footer-blog h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 10px;
+}
+
+/* Liens et textes */
+.footer-blog a,
+.footer-blog p,
+.footer-blog li {
+    color: #e8f3f8;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Liste */
+.footer-blog ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-blog li {
+    margin-bottom: 7px;
+}
+
+/* Effet au passage de la souris */
+.footer-blog a:hover {
+    color: #4dd0e1;
+    padding-left: 5px;
+    transition: 0.3s;
+}
+
+/* Partie coordonnées */
+.footer-contact p {
+    margin: 10px 0;
+}
+
+/* Ligne du bas */
+.footer-bottom {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+
+    text-align: center;
+    font-size: 14px;
+    color: #d5e6ed;
+}
+
+/* RESPONSIVE*/
+
+@media (max-width: 768px) {
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+    .footer-blog {
+        width: 100%;
+    }
+
+    .footer-blog h1 {
+        font-size: 20px;
+    }
+}
+
+/* actualites */
+
+.actualites {
+    background-color: #f5f9fc;
+}
+
+.actualites h1 {
+    font-weight: 700;
+    color: #210e77;
+}
+
+.actualites > .container > .text-center p {
+    color: #4b58cc;
+}
+
+
+/* Carte d'actualité */
+
+.actualite-card {
+    height: 100%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.actualite-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Image */
+
+.actualite-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.actualite-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.actualite-card:hover .actualite-image img {
+    transform: scale(1.05);
+}
+
+
+/* Contenu */
+
+.actualite-content {
+    padding: 25px;
+}
+
+.actualite-category {
+    display: inline-block;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #087cc1;
+
+    margin-bottom: 10px;
+}
+
+.actualite-content h2 {
+    font-size: 22px;
+    color: #0b3d5c;
+    margin-bottom: 15px;
+}
+
+.actualite-content p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* Bouton */
+
+.actualite-content .btn {
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+
+/* Téléphone */
+
+@media (max-width: 768px) {
+
+    .actualite-image {
+        height: 200px;
+    }
+
+    .actualite-content h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* conseils de santé */
+
+
+/* ============================
+   BANNIÈRE CONSEILS SANTÉ
+============================ */
+
+.cs-banner {
+    background: linear-gradient(120deg, #075985, #0796ca);
+    padding: 75px 8%;
+    color: white;
+}
+
+.cs-banner-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.cs-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.cs-banner h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.cs-banner p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.cs-banner-link {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.cs-banner-link:hover {
+    color: #c9f0ff;
+}
+
+
+/* ============================
+   CONTENU PRINCIPAL
+============================ */
+
+.cs-main {
+    background: #f5f8fc;
+    padding: 45px 0 70px;
+}
+
+.cs-breadcrumb {
+    margin-bottom: 30px;
+    color: #777;
+    font-size: 14px;
+}
+
+.cs-breadcrumb a {
+    color: #087cc1;
+    text-decoration: none;
+}
+
+.cs-breadcrumb span {
+    margin-right: 7px;
+}
+
+
+/* ARTICLE */
+
+.cs-article {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.cs-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.cs-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cs-article-body {
+    padding: 35px;
+}
+
+.cs-category {
+    color: #087cc1;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.cs-article-body h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123e59;
+    margin: 15px 0;
+}
+
+.cs-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #888;
+    font-size: 13px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.cs-introduction {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #555;
+    margin: 25px 0;
+}
+
+.cs-section {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cs-section h3 {
+    color: #087cc1;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.cs-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+
+/* ============================
+   CONCLUSION
+============================ */
+
+.cs-conclusion {
+    margin-top: 30px;
+    padding: 25px;
+    background: #eaf6fc;
+    border-left: 5px solid #0789c2;
+    border-radius: 8px;
+}
+
+.cs-conclusion h3 {
+    color: #075985;
+    font-weight: 700;
+}
+
+.cs-conclusion p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* BARRE LATÉRALE */
+
+.cs-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cs-side-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.cs-side-card h3 {
+    font-size: 21px;
+    color: #075985;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.cs-side-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.cs-appointment {
+    background: #eaf6fc;
+}
+
+.cs-appointment a {
+    display: inline-block;
+    background: #087cc1;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.cs-appointment a:hover {
+    background: #075985;
+    color: white;
+}
+
+.cs-other-link {
+    color: #087cc1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* ============================
+   RESPONSIVE
+============================ */
+
+@media (max-width: 768px) {
+
+    .cs-banner {
+        padding: 50px 7%;
+    }
+
+    .cs-banner h1 {
+        font-size: 30px;
+    }
+
+    .cs-image {
+        height: 250px;
+    }
+
+    .cs-article-body {
+        padding: 22px;
+    }
+
+    .cs-article-body h2 {
+        font-size: 24px;
+    }
+
+    .cs-sidebar {
+        margin-top: 10px;
+    }
+}
+
+/* campagne depistrage */
+
+/* ==================================
+   BANNIÈRE CAMPAGNE DE DÉPISTAGE
+================================== */
+
+.cd-banner {
+    background: linear-gradient(120deg, #075985, #0796ca);
+    padding: 75px 8%;
+    color: white;
+}
+
+.cd-banner-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.cd-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.cd-banner h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.cd-banner p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.cd-back-link {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.cd-back-link:hover {
+    color: #c9f0ff;
+}
+
+
+/* ==================================
+   CONTENU PRINCIPAL
+================================== */
+
+.cd-main {
+    background: #f5f8fc;
+    padding: 45px 0 70px;
+}
+
+.cd-breadcrumb {
+    margin-bottom: 30px;
+    color: #777;
+    font-size: 14px;
+}
+
+.cd-breadcrumb a {
+    color: #087cc1;
+    text-decoration: none;
+    margin-right: 7px;
+}
+
+.cd-breadcrumb span {
+    margin-right: 7px;
+}
+
+
+/* ==================================
+   ARTICLE
+================================== */
+
+.cd-article {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+
+/* Image principale */
+
+.cd-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.cd-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Corps de l'article */
+
+.cd-article-body {
+    padding: 35px;
+}
+
+.cd-category {
+    color: #087cc1;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.cd-article-body h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123e59;
+    margin: 15px 0;
+}
+
+
+/* Informations */
+
+.cd-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #888;
+    font-size: 13px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+
+/* Introduction */
+
+.cd-introduction {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #444;
+    margin: 25px 0;
+}
+
+
+/* Paragraphes */
+
+.cd-section {
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cd-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+    text-align: justify;
+    margin: 0;
+}
+
+
+/* ==================================
+   RÉSUMÉ
+================================== */
+
+.cd-summary {
+    margin-top: 30px;
+    padding: 25px;
+    background: #eaf6fc;
+    border-left: 5px solid #0789c2;
+    border-radius: 8px;
+}
+
+.cd-summary h3 {
+    color: #075985;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.cd-summary h3 span {
+    color: #0789c2;
+}
+
+.cd-summary p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+
+/* ==================================
+   PIED DE L'ARTICLE
+================================== */
+
+.cd-article-footer {
+    margin-top: 30px;
+}
+
+.cd-return {
+    display: inline-block;
+    background: #087cc1;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.cd-return:hover {
+    background: #075985;
+    color: white;
+}
+
+
+/* BARRE LATÉRALE */
+
+.cd-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cd-side-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.cd-side-card h3 {
+    font-size: 21px;
+    color: #075985;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.cd-side-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.cd-side-card a {
+    display: inline-block;
+    color: #087cc1;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.cd-side-card a:hover {
+    color: #075985;
+}
+
+.cd-prevention {
+    background: #eaf6fc;
+}
+
+
+/*RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .cd-banner {
+        padding: 50px 7%;
+    }
+
+    .cd-banner h1 {
+        font-size: 30px;
+    }
+
+    .cd-image {
+        height: 250px;
+    }
+
+    .cd-article-body {
+        padding: 22px;
+    }
+
+    .cd-article-body h2 {
+        font-size: 24px;
+    }
+
+    .cd-introduction {
+        font-size: 16px;
+    }
+
+    .cd-section p {
+        text-align: left;
+    }
+
+    .cd-sidebar {
+        margin-top: 10px;
+    }
+
+}
+
+/* neurologie */
+
+/* ==================================
+   BANNIÈRE NEUROLOGIE
+================================== */
+
+.neuro-banner {
+    background: linear-gradient(120deg, #075985, #0796ca);
+    padding: 75px 8%;
+    color: white;
+}
+
+.neuro-banner-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.neuro-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.18);
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.neuro-banner h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.neuro-banner p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.neuro-back-link {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.neuro-back-link:hover {
+    color: #c9f0ff;
+}
+
+
+/*CONTENU PRINCIPAL*/
+
+.neuro-main {
+    background: #f5f8fc;
+    padding: 45px 0 70px;
+}
+
+.neuro-breadcrumb {
+    margin-bottom: 30px;
+    color: #777;
+    font-size: 14px;
+}
+
+.neuro-breadcrumb a {
+    color: #087cc1;
+    text-decoration: none;
+    margin-right: 7px;
+}
+
+.neuro-breadcrumb span {
+    margin-right: 7px;
+}
+
+
+/* ARTICLE*/
+
+.neuro-article {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+
+/* IMAGE */
+
+.neuro-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.neuro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.neuro-article:hover .neuro-image img {
+    transform: scale(1.02);
+}
+
+
+/* CORPS DE L'ARTICLE */
+
+.neuro-article-body {
+    padding: 35px;
+}
+
+.neuro-category {
+    color: #087cc1;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.neuro-article-body h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #123e59;
+    margin: 15px 0;
+}
+
+
+/* INFORMATIONS */
+
+.neuro-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: #888;
+    font-size: 13px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+
+/* INTRODUCTION */
+
+.neuro-introduction {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #444;
+    margin: 25px 0;
+}
+
+
+/* SECTIONS */
+
+.neuro-section {
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.neuro-section h3 {
+    color: #087cc1;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.neuro-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 16px;
+    text-align: justify;
+    margin: 0;
+}
+
+
+/* ==================================
+   RÉSUMÉ
+================================== */
+
+.neuro-summary {
+    margin-top: 30px;
+    padding: 25px;
+    background: #eaf6fc;
+    border-left: 5px solid #0789c2;
+    border-radius: 8px;
+}
+
+.neuro-summary h3 {
+    color: #075985;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.neuro-summary h3 span {
+    color: #0789c2;
+}
+
+.neuro-summary p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+
+/* ==================================
+   NOTE MÉDICALE
+================================== */
+
+.neuro-note {
+    background: #fff5e5;
+    border-left: 5px solid #e9a23b;
+    padding: 18px 22px;
+    margin-top: 25px;
+    border-radius: 8px;
+    color: #684b1b;
+    line-height: 1.8;
+}
+
+.neuro-note strong {
+    font-weight: 700;
+}
+
+
+/* RETOUR AUX ACTUALITÉS*/
+
+.neuro-article-footer {
+    margin-top: 30px;
+}
+
+.neuro-return {
+    display: inline-block;
+    background: #087cc1;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.neuro-return:hover {
+    background: #075985;
+    color: white;
+}
+
+
+/* ==================================
+   BARRE LATÉRALE
+================================== */
+
+.neuro-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.neuro-side-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.neuro-side-card h3 {
+    font-size: 21px;
+    color: #075985;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.neuro-side-card p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.neuro-side-card a {
+    display: inline-block;
+    color: #087cc1;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.neuro-side-card a:hover {
+    color: #075985;
+}
+
+.neuro-prevention {
+    background: #eaf6fc;
+}
+
+.neuro-contact {
+    background: #075985;
+}
+
+.neuro-contact h3,
+.neuro-contact p {
+    color: white;
+}
+
+.neuro-contact a {
+    background: white;
+    color: #075985;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+.neuro-contact a:hover {
+    background: #eaf6fc;
+}
+
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+    .neuro-banner {
+        padding: 50px 7%;
+    }
+
+    .neuro-banner h1 {
+        font-size: 30px;
+    }
+
+    .neuro-image {
+        height: 250px;
+    }
+
+    .neuro-article-body {
+        padding: 22px;
+    }
+
+    .neuro-article-body h2 {
+        font-size: 24px;
+    }
+
+    .neuro-introduction {
+        font-size: 16px;
+    }
+
+    .neuro-section p {
+        text-align: left;
+    }
+
+    .neuro-sidebar {
+        margin-top: 10px;
+    }
+
+}
+

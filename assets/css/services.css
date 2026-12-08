@@ -1,0 +1,345 @@
+/* PAGE SERVICES - HOPITAL SAINTE FAMILLE */
+
+/* BANNIÈRE */
+
+.services-banner {
+    min-height: 420px;
+    background:
+        linear-gradient(rgba(0, 48, 100, 0.75),
+                        rgba(0, 48, 100, 0.75)),
+        url("/assets/images/services/banniere-services.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.services-banner-content {
+    max-width: 800px;
+}
+
+.banner-label {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #bdeaff;
+}
+
+.services-banner h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.services-banner p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn-services {
+    background: #0d91cf;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-services:hover {
+    background: white;
+    color: #0756a5;
+    transform: translateY(-3px);
+}
+
+
+/* TITRES DES SECTIONS */
+
+.section-heading {
+    max-width: 750px;
+    margin: auto;
+}
+
+.section-label {
+    color: #0786c5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #0756a5;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* CARTES DES SERVICES */
+
+.service-card {
+    height: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+}
+
+.service-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.08);
+}
+
+.service-content {
+    padding: 22px;
+}
+
+.service-content h3 {
+    color: #0756a5;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.service-content p {
+    color: #666;
+    line-height: 1.7;
+    min-height: 80px;
+}
+
+.service-link {
+    display: inline-block;
+    color: #0786c5;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.service-link:hover {
+    color: #0756a5;
+    text-decoration: underline;
+}
+
+
+/* AUTRES PRESTATIONS */
+
+.prestations-section {
+    background: #f2f7fb;
+}
+
+.prestation-card {
+    height: 100%;
+    background: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+
+    border: 1px solid #e4edf4;
+
+    transition: 0.3s;
+}
+
+.prestation-card:hover {
+    border-color: #0786c5;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.prestation-icon {
+    width: 55px;
+    height: 55px;
+
+    background: #e2f3fc;
+    color: #0786c5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.prestation-card h3 {
+    color: #0756a5;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.prestation-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* POURQUOI NOUS CHOISIR */
+
+.avantage-card {
+    height: 100%;
+    text-align: center;
+    padding: 28px 18px;
+    border-radius: 10px;
+    background: white;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.avantage-card:hover {
+    transform: translateY(-5px);
+}
+
+.avantage-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+    background: #e5f5fc;
+    color: #0786c5;
+
+    font-size: 30px;
+}
+
+.avantage-card h3 {
+    color: #0756a5;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.avantage-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* APPEL AUX RENDEZ-VOUS */
+
+.appel-rdv {
+    background: linear-gradient(120deg, #0756a5, #109bd0);
+    color: white;
+    padding: 65px 20px;
+}
+
+.appel-rdv h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.appel-rdv p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn-appel-rdv {
+    background: white;
+    color: #0756a5;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-appel-rdv:hover {
+    background: #e5f5fc;
+    color: #0756a5;
+    transform: translateY(-3px);
+}
+
+
+/* GALERIE */
+
+.galerie-item {
+    height: 240px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.galerie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.galerie-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .services-banner {
+        min-height: 350px;
+    }
+
+    .services-banner h1 {
+        font-size: 32px;
+    }
+
+    .services-banner p {
+        font-size: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .service-image {
+        height: 200px;
+    }
+
+    .appel-rdv h2 {
+        font-size: 26px;
+    }
+
+    .galerie-item {
+        height: 210px;
+    }
+
+}

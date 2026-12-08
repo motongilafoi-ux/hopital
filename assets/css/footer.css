@@ -1,0 +1,135 @@
+/* FOOTER GENERAL */
+
+.footer {
+    background: #101e75;
+    color: white;
+    padding: 55px 0 0;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    padding-bottom: 40px;
+}
+
+/* TITRES */
+
+.footer-blog h3 {
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: white;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.footer-blog h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 45px;
+    height: 3px;
+    background: #58a6ff;
+    border-radius: 5px;
+}
+
+/* LISTES */
+
+.footer-blog ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-blog ul li {
+    margin-bottom: 14px;
+    color: #e0e7ff;
+    font-size: 14px;
+}
+
+.footer-blog ul li i {
+    color: #75b9ff;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.footer-blog ul li a {
+    color: #e0e7ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-blog ul li a:hover {
+    color: #75b9ff;
+    padding-left: 5px;
+}
+
+/* COORDONNEES */
+
+.footer-contact p {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #e0e7ff;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.footer-contact p i {
+    color: #75b9ff;
+    font-size: 17px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.footer-contact a {
+    color: #e0e7ff;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    color: #75b9ff;
+}
+
+/* BAS DU FOOTER */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    text-align: center;
+    padding: 22px 10px;
+}
+
+.footer-bottom p {
+    color: #cbd5f5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer {
+        padding-top: 40px;
+    }
+
+}
